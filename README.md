@@ -5,11 +5,13 @@ MCSEO Screens 的自动更新器。Fabric 1.21.6 / 客户端模组，和屏幕�
 ## 它做什么
 
 1. **客户端一启动就查**（初始化后 1 秒，还在标题界面），读 GitHub 上的 `update.json`
-2. 和本地 `mcseo_screens` 的版本号比，有新版就在右上角弹原生 Toast：`MCSEO Screens 0.1.1 可用 / 本地 0.1.0`，停留 8 秒
-3. 玩家进世界后再在聊天栏补一份：`[下载] [详情] [忽略]` 三个可点按钮（启动时已查过就不再重复请求）
-4. 点下载 → 存到 `mods/.mcseo-updates/download.jar` → 校验大小、SHA-256、以及 jar 里的 `fabric.mod.json`（id 必须是 `mcseo_screens`，版本号要和清单一致）
-5. 校验通过后登记成"待装"，**退出游戏时**把旧 jar 挪进 `mods/.mcseo-updates/backup/`、新 jar 换进 `mods/`
-6. 下次启动就是新版
+2. 和本地 `mcseo_screens` 的版本号比，有新版就弹一个模态框（照 Xaero 小地图的样子）：
+   `有模组可以更新` / `MCSEO Screens 0.1.1（本地 0.1.0）` / `要现在下载吗？`，下面 **是 / 否 / 这个版本不再提示**
+3. 点「是」→ 后台下载并校验；点「否」→ 这次不装，下次启动还会问；点「这个版本不再提示」→ 版本号写进 `ignored_versions`，以后不再为它弹窗
+4. 如果玩家没在标题界面停留（或者启动时已经进了世界），退回右上角 Toast + 聊天栏 `[下载] [详情] [忽略]` 按钮；启动时已查过就不再重复请求
+5. 下载 → 存到 `mods/.mcseo-updates/download.jar` → 校验大小、SHA-256、以及 jar 里的 `fabric.mod.json`（id 必须是 `mcseo_screens`，版本号要和清单一致）
+6. 校验通过后登记成"待装"，**退出游戏时**把旧 jar 挪进 `mods/.mcseo-updates/backup/`、新 jar 换进 `mods/`
+7. 下次启动就是新版
 
 > 为什么退出时才换：两个 jar 声明同一个 mod id，Fabric 会直接报 duplicate mod id 拒绝启动；运行中的 jar 在 Windows 上也常常换不动。退出时是最干净的时机，换不动就留到下次启动再换（先挪旧的再放新的）。
 
@@ -37,6 +39,7 @@ check_on_start=true
 start_delay_seconds=4
 auto_download=false
 snooze_until_millis=0
+ignored_versions=
 ```
 
 `endpoints` 是**按顺序回退**的地址表：第一个失败就试第二个。2026-12-07 账号由 `3037551153` 改名为 `MCSEO-zongyang`，旧地址 GitHub 仍会跳转（实测 200），所以留在第二位兜底。旧格式的单条 `endpoint=` 仍然兼容，会被读成只有一个地址的列表。
@@ -50,7 +53,7 @@ cd 'G:\MCSEO Updater'
 .\gradlew.bat updaterTest --console=plain    # 本地起 HTTP 服务跑完整链路：检查→下载→校验→换包
 ```
 
-产物：`build\libs\mcseo-updater-0.1.2.jar`
+产物：`build\libs\mcseo-updater-0.1.5.jar`
 
 ## 发一个新版本
 
@@ -78,3 +81,4 @@ src/main/java/com/mcseo/updater/
     └── Stager.java         stage → 换包 → 备份
 harness/UpdaterTest.java    本地 HTTP 端到端自检
 ```
+
