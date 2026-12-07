@@ -1,8 +1,8 @@
 {
   "id": "mcseo_screens",
   "version": "0.1.0",
-  "notes": "首个带自动更新能力的版本。",
-  "size": 0,
-  "sha256": "",
-  "url": ""
+  "notes": "首个带自动更新能力的版本。包里包含：屏幕就是黑混凝土本身（零方块实体）、红外线瞄准（按手分左右）、5 格内空手可点 / 5 格外必须拿控制器。",
+  "size": 2229635,
+  "sha256": "9ac68edc83a2adf086772464c21ec017b001deb734927b7fca4a055bfee2acd9",
+  "url": "dist/mcseo-screens-0.1.0.jar"
 }
