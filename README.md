@@ -25,7 +25,7 @@
 清单地址：
 
 ```
-https://raw.githubusercontent.com/3037551153/mcseo-screens/main/update.json
+https://raw.githubusercontent.com/MCSEO-zongyang/mcseo-screens/main/update.json
 ```
 
 ## update.json
@@ -52,3 +52,7 @@ https://raw.githubusercontent.com/3037551153/mcseo-screens/main/update.json
 3. 提交到 `main`
 
 客户端下次启动就能看到。
+
+
+> 账号改名为 **MCSEO-zongyang** 之后，客户端配置里的 "endpoints" 支持逗号分隔多个地址，按顺序回退；旧地址仍留在第二位兜底。
+
