@@ -1,8 +1,8 @@
 {
   "id": "mcseo_screens",
-  "version": "0.1.0",
-  "notes": "首个带自动更新能力的版本。包里包含：屏幕就是黑混凝土本身（零方块实体）、红外线瞄准（按手分左右）、5 格内空手可点 / 5 格外必须拿控制器。",
+  "version": "0.1.1",
+  "notes": "首个通过 GitHub 自动分发的版本：进游戏后更新器会检查更新、下载校验，退出游戏时自动换包，下次启动就是这一版。",
   "size": 2229635,
-  "sha256": "9ac68edc83a2adf086772464c21ec017b001deb734927b7fca4a055bfee2acd9",
-  "url": "dist/mcseo-screens-0.1.0.jar"
+  "sha256": "3727199751472834366c4dbb4dac31fe2ef7140e5e2a7a443dbbbf6f5e0a67b0",
+  "url": "dist/mcseo-screens-0.1.1.jar"
 }
