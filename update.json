@@ -1,8 +1,21 @@
 {
+  "schema": 2,
   "id": "mcseo_screens",
   "version": "0.1.3",
   "notes": "亮度真正生效：存下来的 brightness 启动即读取（以前要按一次 [ ] 才加载）；曲线改纯 gamma，深色画面不再被压黑；默认 1.80、上限 3.00",
   "size": 2229962,
   "sha256": "d95beed5b1870a411af28075d9e063c271011db2c2a2aa1705cfb303f3f22f16",
-  "url": "dist/mcseo-screens-0.1.3.jar"
+  "url": "dist/mcseo-screens-0.1.3.jar",
+  "mods": [
+    {
+      "id": "mcseo_screens",
+      "name": "MCSEO Screens",
+      "version": "0.1.3",
+      "file": "mcseo-screens-0.1.3.jar",
+      "notes": "亮度真正生效：存下来的 brightness 启动即读取（以前要按一次 [ ] 才加载）；曲线改纯 gamma，深色画面不再被压黑；默认 1.80、上限 3.00",
+      "size": 2229962,
+      "sha256": "d95beed5b1870a411af28075d9e063c271011db2c2a2aa1705cfb303f3f22f16",
+      "url": "dist/mcseo-screens-0.1.3.jar"
+    }
+  ]
 }
