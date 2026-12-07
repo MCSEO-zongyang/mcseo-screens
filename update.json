@@ -1,8 +1,8 @@
 {
   "id": "mcseo_screens",
-  "version": "0.1.1",
-  "notes": "首个通过 GitHub 自动分发的版本：进游戏后更新器会检查更新、下载校验，退出游戏时自动换包，下次启动就是这一版。",
-  "size": 2229635,
-  "sha256": "3727199751472834366c4dbb4dac31fe2ef7140e5e2a7a443dbbbf6f5e0a67b0",
-  "url": "dist/mcseo-screens-0.1.1.jar"
+  "version": "0.1.2",
+  "notes": "屏幕亮度重做：去掉把暗部压黑的对比度补偿，改成纯 gamma；默认 1.60、上限 3.00，深色画面能看清了",
+  "size": 2229735,
+  "sha256": "f92a5856519956f1067c6ff03ae31c69ce66861cfcb5576c3a6c39aeec8f2a55",
+  "url": "dist/mcseo-screens-0.1.2.jar"
 }
